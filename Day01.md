@@ -66,3 +66,34 @@ The second response explained the same concept using an AI Travel Booking Agent 
 **Conclusion:**
 
 Asking the same question twice produced different levels of detail and presentation, even though the main information remained similar.
+
+
+## 4. Hallucination Experiment
+
+**Question asked:**
+
+As of 23 December 2026, what is the latest major ISRO mission? Give its mission name, launch date and official source.
+
+**Tool used:** ChatGPT
+
+**AI Answer:**
+
+GSLV-F18 / NVS-03 Mission, launched on 30 October 2026.
+
+**Verification Source:**
+
+Official ISRO website:
+https://www.isro.gov.in/LaunchMissions.html
+
+**Verification Result:**
+
+The official ISRO launch records confirmed the mission name, launch date and payload.
+
+**Finding:**
+
+No hallucination was identified in this particular response. The experiment demonstrated the importance of verifying AI-generated information using official sources.
+
+**Conclusion:**
+
+AI can provide accurate information, but users should always verify important facts using reliable sources.
+
