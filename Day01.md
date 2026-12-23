@@ -39,28 +39,30 @@ Examples:
 
 ## 3. Chatbot Experiment
 
-Question asked: [Write your question here]
+**Question asked:**
 
-Answer 1: [Record the first answer]
+What is an AI Agent? Explain with one real-world example and how it differs from a traditional chatbot.
 
-Answer 2: [Record the second answer]
+**Tool used:** ChatGPT
 
-Observation: [Compare the two answers. Mention what was similar and different.]
+### Answer 1
+The first response explained an AI Agent in detail using an AI Travel Booking Agent example. It described searching for transport, comparing prices, finding hotels and preparing an itinerary.
 
-## 4. Hallucination Experiment
+### Answer 2
+The second response explained the same concept using an AI Travel Booking Agent example. It also mentioned the use of external tools and APIs to complete tasks.
 
-Question asked: [Write a question about a recent or local fact]
+### Comparison and Observation
 
-AI answer: [Record the answer]
+**Similarities:**
+- Both defined an AI Agent as a system that understands goals, plans and performs actions.
+- Both used an AI travel booking agent as an example.
+- Both explained the difference between a traditional chatbot and an AI Agent.
 
-Verification source: [Add the reliable source used to check it]
+**Differences:**
+- The first answer was more detailed and included a travel budget and approval before booking.
+- The second answer was shorter and highlighted external tools and APIs.
+- Both answers communicated the same main idea using different explanations.
 
-Finding: [Mention whether the answer was correct or contained a hallucination.]
+**Conclusion:**
 
-## 5. My Learning Summary
-
-Today I learned the differences between AI, ML, DL and GenAI. I also understood how AI Agents differ from traditional chatbots and explored the importance of checking AI-generated information.
-
-## 6. Key Takeaway
-
-AI Agents can do more than generate answers. They can use tools, make decisions and perform actions to achieve goals.
+Asking the same question twice produced different levels of detail and presentation, even though the main information remained similar.
