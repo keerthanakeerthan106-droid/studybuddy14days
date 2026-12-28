@@ -2,60 +2,40 @@
 import os
 from dotenv import load_dotenv
 from langchain_groq import ChatGroq
+from langchain_ollama import ChatOllama
 
 load_dotenv()
 
 
 def get_llm(temperature=0.3):
-    return ChatGroq(
-        model="openai/gpt-oss-120b",
-        temperature=temperature,
-        api_key=os.getenv("GROQ_API_KEY")
-    )
+    provider = os.getenv("LLM_PROVIDER", "groq").lower()
+
+    if provider == "groq":
+        return ChatGroq(
+            model="openai/gpt-oss-120b",
+            temperature=temperature,
+            api_key=os.getenv("GROQ_API_KEY")
+        )
+
+    elif provider == "ollama":
+        return ChatOllama(
+            model="llama3.2:1b",
+            temperature=temperature
+        )
+
+    else:
+        raise ValueError(
+            "Invalid LLM_PROVIDER. Choose 'groq' or 'ollama'."
+        )
 
 
 if __name__ == "__main__":
+    llm = get_llm()
 
-    question = "Explain what an LLM is in 3 short lines."
-
-    # Three different system messages
-    prompts = [
-        "You are a patient teacher for beginners.",
-        "You are a strict examiner. Explain precisely.",
-        "You are a friendly person who explains everything using cricket examples."
-    ]
-
-    # Test three different roles
-    for prompt in prompts:
-        print("\n" + "=" * 50)
-        print("SYSTEM:", prompt)
-
-        llm = get_llm(temperature=0.3)
-
-        reply = llm.invoke([
-            ("system", prompt),
-            ("human", question)
-        ])
-
-        print("AI:", reply.content)
-
-    # Temperature comparison
-    print("\n" + "=" * 50)
-    print("TEMPERATURE 0")
-
-    llm = get_llm(temperature=0)
     reply = llm.invoke([
-        ("system", "You are a friendly teacher."),
-        ("human", question)
+        ("system", "You are a patient teacher for beginners."),
+        ("human", "Explain what an LLM is in 3 short lines.")
     ])
-    print(reply.content)
 
-    print("\n" + "=" * 50)
-    print("TEMPERATURE 1")
-
-    llm = get_llm(temperature=1)
-    reply = llm.invoke([
-        ("system", "You are a friendly teacher."),
-        ("human", question)
-    ])
-    print(reply.content)
+    print("Provider:", os.getenv("LLM_PROVIDER", "groq"))
+    print("AI Response:", reply.content)
