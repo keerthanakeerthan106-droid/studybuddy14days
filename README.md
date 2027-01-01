@@ -11,6 +11,7 @@ StudyBuddy is my learning project where I explore Artificial Intelligence, under
 - Day 02: First LLM API Call using Python, LangChain and Groq ✅
 - Day 03: Open-Weight vs Closed Models, Model Comparison and Dynamic Provider Switching ✅
 - Day 04: Prompt Templates, LCEL, Output Parsers and Building Your First Chains ✅
+- Day 05: Structured Output, Pydantic Models, Flashcards and Interactive Quizzes ✅
 
 ## 🎯 Goal
 
